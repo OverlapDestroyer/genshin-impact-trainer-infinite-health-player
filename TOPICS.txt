@@ -1,0 +1,17 @@
+genshin-impact-trainer-infinite
+genshin-impact
+impact-trainer
+trainer-infinite
+infinite-health
+health-player
+genshin-impact-trainer
+pity-counter
+banner-planner
+pull-log
+team-notes
+input-fields
+result-readout
+genshin-impact-windows
+genshin-impact-tool
+genshin-impact-build-planner
+genshin-impact-scenario-planner

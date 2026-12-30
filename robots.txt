@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://overlapdestroyer.github.io/genshin-impact-trainer-infinite-health-player/sitemap.xml
